@@ -1,0 +1,90 @@
+/* SelloCloud Frontend Styles */
+.scwoo-pincode-box {
+	margin: 16px 0;
+	padding: 14px;
+	border: 1px solid #e2e8f0;
+	border-radius: 6px;
+	background: #f8fafc;
+}
+.scwoo-pincode-label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+.scwoo-pincode-input-row {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+.scwoo-pincode-field {
+	max-width: 190px;
+}
+.scwoo-pincode-result {
+	margin-top: 10px;
+	font-size: 0.92em;
+}
+.scwoo-pincode-result.scwoo-ok {
+	color: #166534;
+}
+.scwoo-pincode-result.scwoo-err {
+	color: #b91c1c;
+}
+.scwoo-tracking-card {
+	margin: 20px 0;
+	padding: 16px;
+	border-left: 4px solid #0052cc;
+	background-color: #f4f6fa;
+	border-radius: 4px;
+}
+.scwoo-tracking-card h3 {
+	margin-top: 0;
+	color: #0052cc;
+}
+.scwoo-track-btn {
+	display: inline-block;
+}
+.scwoo-track-form-wrap {
+	max-width: 640px;
+}
+.scwoo-timeline-wrap {
+	margin: 12px 0;
+}
+.scwoo-status-pill {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 999px;
+	background: #dbeafe;
+	color: #1e40af;
+	font-weight: 600;
+	font-size: 0.9em;
+}
+.scwoo-timeline-list {
+	list-style: none;
+	margin: 10px 0 0;
+	padding: 0 0 0 14px;
+	border-left: 2px solid #cbd5e1;
+}
+.scwoo-timeline-list li {
+	position: relative;
+	padding: 0 0 10px 10px;
+}
+.scwoo-timeline-list li::before {
+	content: "";
+	position: absolute;
+	left: -20px;
+	top: 6px;
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: #0052cc;
+}
+.scwoo-ev-status {
+	font-weight: 600;
+}
+.scwoo-ev-date {
+	color: #64748b;
+}
+.scwoo-ev-remark {
+	font-size: 0.9em;
+	color: #475569;
+}

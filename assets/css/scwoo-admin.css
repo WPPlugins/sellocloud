@@ -1,0 +1,209 @@
+/* SelloCloud Admin Styles */
+.scwoo-admin-wrap {
+	max-width: 880px;
+}
+.scwoo-admin-wrap .scwoo-subtitle {
+	color: #50575e;
+	margin: 4px 0 16px;
+	font-size: 13.5px;
+}
+.scwoo-admin-wrap .scwoo-grid {
+	display: grid;
+	gap: 16px;
+	margin-top: 12px;
+}
+.scwoo-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-top: 3px solid #88001b;
+	border-radius: 6px;
+	padding: 20px 24px;
+}
+.scwoo-card h2 {
+	margin: 0 0 12px;
+	font-size: 16px;
+	color: #1d2327;
+}
+.scwoo-status-row {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-bottom: 10px;
+}
+.scwoo-badge {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-weight: 600;
+	font-size: 12px;
+}
+.scwoo-badge-ok {
+	background: #dcfce7;
+	color: #166534;
+}
+.scwoo-badge-pending {
+	background: #fef3c7;
+	color: #92400e;
+}
+.scwoo-connect-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 12px 0 4px;
+}
+.scwoo-connect-actions .button {
+	min-width: 84px;
+	text-align: center;
+}
+.scwoo-tip-btn,
+.scwoo-help-tip {
+	position: relative;
+}
+.scwoo-tip-btn[data-tooltip]:hover::after,
+.scwoo-tip-btn[data-tooltip]:focus-visible::after,
+.scwoo-help-tip[data-tooltip]:hover::after,
+.scwoo-help-tip[data-tooltip]:focus::after {
+	content: attr(data-tooltip);
+	position: absolute;
+	top: calc(100% + 8px);
+	background: #1d2327;
+	color: #ffffff;
+	font-size: 11.5px;
+	font-weight: 400;
+	line-height: 1.4;
+	padding: 6px 10px;
+	border-radius: 4px;
+	white-space: normal;
+	width: max-content;
+	max-width: 240px;
+	text-align: left;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+	z-index: 1000;
+	pointer-events: none;
+}
+.scwoo-tip-btn[data-tooltip]:hover::after,
+.scwoo-tip-btn[data-tooltip]:focus-visible::after {
+	left: 0;
+	transform: none;
+}
+.scwoo-help-tip[data-tooltip]:hover::after,
+.scwoo-help-tip[data-tooltip]:focus::after {
+	left: 50%;
+	transform: translateX(-50%);
+}
+.scwoo-tip-btn[data-tooltip]:hover::before,
+.scwoo-tip-btn[data-tooltip]:focus-visible::before,
+.scwoo-help-tip[data-tooltip]:hover::before,
+.scwoo-help-tip[data-tooltip]:focus::before {
+	content: "";
+	position: absolute;
+	top: calc(100% + 2px);
+	border: 6px solid transparent;
+	border-bottom-color: #1d2327;
+	z-index: 1000;
+	pointer-events: none;
+}
+.scwoo-tip-btn[data-tooltip]:hover::before,
+.scwoo-tip-btn[data-tooltip]:focus-visible::before {
+	left: 20px;
+	transform: none;
+}
+.scwoo-help-tip[data-tooltip]:hover::before,
+.scwoo-help-tip[data-tooltip]:focus::before {
+	left: 50%;
+	transform: translateX(-50%);
+}
+.scwoo-admin-wrap .form-table th {
+	width: 220px;
+	padding-right: 18px;
+}
+.scwoo-help-tip {
+	float: right;
+	display: inline-block;
+	width: 13px;
+	height: 13px;
+	line-height: 13px;
+	text-align: center;
+	margin: 3px 0 0 8px;
+	border-radius: 50%;
+	background: #646970;
+	color: #ffffff;
+	font-size: 9px;
+	font-weight: 700;
+	cursor: default;
+}
+.scwoo-advanced .form-table {
+	margin-top: 8px;
+}
+.scwoo-btn-brand.button-primary {
+	background: #88001b;
+	border-color: #700016;
+	color: #ffffff;
+}
+.scwoo-btn-brand.button-primary:hover,
+.scwoo-btn-brand.button-primary:focus {
+	background: #6d0015;
+	border-color: #590011;
+	color: #ffffff;
+}
+.scwoo-advanced {
+	margin-top: 14px;
+	border-top: 1px solid #e5e7eb;
+	padding-top: 10px;
+}
+.scwoo-advanced > summary {
+	cursor: pointer;
+	font-weight: 600;
+	color: #1d2327;
+	padding: 6px 0;
+	font-size: 13.5px;
+}
+.scwoo-shortcodes-note {
+	margin: 8px 0 4px;
+	padding: 10px 12px;
+	background: #f6f7f7;
+	border-radius: 4px;
+	font-size: 12.5px;
+	color: #50575e;
+}
+.scwoo-sync-feedback {
+	margin-top: 10px;
+	font-weight: 500;
+}
+.scwoo-sync-feedback.scwoo-ok {
+	color: #166534;
+}
+.scwoo-sync-feedback.scwoo-err {
+	color: #b91c1c;
+}
+.scwoo-warehouse-preview {
+	margin-top: 14px;
+	padding: 12px;
+	background: #f6f7f7;
+	border-radius: 4px;
+}
+.scwoo-warehouse-preview ul {
+	margin: 6px 0 0 18px;
+	list-style: disc;
+}
+.scwoo-metabox-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-top: 10px;
+}
+.scwoo-metabox-actions .button {
+	text-align: center;
+}
+.scwoo-metabox-feedback {
+	margin-top: 8px;
+	font-weight: 500;
+}
+.scwoo-metabox-feedback.scwoo-ok {
+	color: #166534;
+}
+.scwoo-metabox-feedback.scwoo-err {
+	color: #b91c1c;
+}
